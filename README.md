@@ -103,20 +103,12 @@
   <img src="Assets/project-banners/kvm-in-wsl-banner.png" alt="KVM in WSL" width="450"/>
 </a>
 
-<table style="width: 100%;">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/PirvuDanielCatalin/Confluence-Exporter-API">
-        <img src="Assets/project-banners/confluence-exporter-api-banner.png" alt="Confluence Exporter API" width="400"/>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/PirvuDanielCatalin/Confluence-Exporter-UI">
-        <img src="Assets/project-banners/confluence-exporter-ui-banner.png" alt="Confluence Exporter UI" width="400"/>
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/PirvuDanielCatalin/Confluence-Exporter-API">
+  <img src="Assets/project-banners/confluence-exporter-api-banner.png" alt="Confluence Exporter API" width="400" hspace="15"/>
+</a>
+<a href="https://github.com/PirvuDanielCatalin/Confluence-Exporter-UI">
+  <img src="Assets/project-banners/confluence-exporter-ui-banner.png" alt="Confluence Exporter UI" width="400" hspace="15"/>
+</a>
 
 </div>
 
